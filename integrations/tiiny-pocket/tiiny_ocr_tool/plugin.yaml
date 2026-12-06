@@ -1,0 +1,17 @@
+name: tiiny-pocket-tools
+version: 0.2.0
+description: Local Tiiny Pocket OCR and Hunyuan3D tools for Hermes
+provides_tools:
+  - tiiny_ocr_image
+  - tiiny_make_3d
+config_schema:
+  base_url:
+    type: str
+    default: http://openai.api.tiiny/v1
+    label: Tiiny API base URL
+    description: OpenAI-compatible Tiiny endpoint on your LAN
+  api_key:
+    type: secret
+    env: TIINY_API_KEY
+    label: Tiiny API key
+    description: Shared with the Tiiny model-provider profile

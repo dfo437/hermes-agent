@@ -13,7 +13,19 @@ act/
 .act-sandbox-agent.*
 .venv/
 .venv
+# Editor and IDE metadata
+.idea/
 .vscode/
+*.iml
+.project
+.classpath
+.settings/
+.metadata/
+nbproject/private/
+nbproject/genfiles.properties
+.nb-gradle/
+nbbuild/
+nbdist/
 .env
 .op.env
 .env.local

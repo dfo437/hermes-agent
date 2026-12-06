@@ -1,0 +1,4 @@
+name: tiiny-pocket
+kind: model-provider
+version: 0.1.0
+description: Tiiny Pocket OpenAI-compatible model provider
